@@ -1,0 +1,50 @@
+/**
+ * @name Betterish Redman Sea
+ * @author DevilBro
+ * @version 1.0.5
+ * @description Allows you to use a background image without greatly altering the basic look of Discord.
+ * @source https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/master/Themes/BasicBackground/BasicBackground.theme.css
+ * @invite Jx3TjNS
+ * @donate https://www.paypal.me/MircoWittrien
+ * @patreon https://www.patreon.com/MircoWittrien
+ * @website https://github.com/mwittrien/BetterDiscordAddons/tree/master/Themes/BasicBackground
+ * @authorId 278543574059057154
+ * @BDEditor BasicBackground
+*/
+
+@import url('https://mwittrien.github.io/BetterDiscordAddons/Themes/BasicBackground/BasicBackground.css');
+
+:root {
+  --background: url('https://c10.patreonusercontent.com/4/patreon-media/p/post/146261200/975bc659a3f34af2a196dd3e10dfa901/eyJ3IjoxMDgwfQ%3D%3D/1.png?token-hash=GZZdxy7V8FEYsAKRVvEDG_4JxGHDvuuUcO0UZJD7zOQ%3D&token-time=1777075200');
+  --backgroundsize: cover;
+  --backgroundposition: center;
+  --backgroundblur: 0px;
+  --popout: var(--background);
+  --popoutsize: var(--backgroundsize);
+  --backgroundposition: center;
+  --popoutblur: 0px;
+  --transparencycolor: 0,0,0;
+  --accentcolor: 126,44,72;
+  --backdrop: rgb(0,0,0,0.85);
+  --textshadow: rgb(0,0,0,1);
+  --transparencyalpha: 0;
+  --messagetransparency: 0.62;
+  --guildchanneltransparency: 0.18;
+  --chatinputtransparency: 0;
+  --memberlisttransparency: 0;
+  --font: Whitney;
+  --textbrightest: 255,255,255;
+  --textbrighter: 0,0,0;
+  --textbright: 255,0,0;
+  --textdark: 0,0,0;
+  --textdarker: 0,0,0;
+  --textdarkest: 194,204,255;
+  --settingsicons: 1;
+  --backdropsize: var(--background-size);
+  --backdropblur: 0px;
+  --version1_0_5: none;
+}
+
+/* Any custom CSS below here */
+
+
